@@ -1,0 +1,12 @@
+[project]
+name = "react-gpt5"
+version = "0.2.0"
+description = "A react-style agent from scratch using function calling with GPT-5."
+authors = [{ name = "James Dickson" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.99.5",
+    "tavily-python>=0.7.10",
+    "uipath>=2.1.14",
+]
